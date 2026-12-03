@@ -32,8 +32,8 @@ A high-performance Desktop application built in **Java** to manage library recor
 
 | Feature / Screen | Screenshot |
 | --- | --- |
-| Main Menu / Dashboard | ![Book Screen](screenshot/book.png) |
-| Book Search (O(log n)) | ![Report Screen](screenshot/report.png) |
+| Book Screen / Dashboard | ![Book Screen](screenshot/book.png) |
+
 
 ---
 
