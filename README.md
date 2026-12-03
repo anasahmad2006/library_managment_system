@@ -32,8 +32,8 @@ A high-performance Desktop application built in **Java** to manage library recor
 
 | Feature / Screen | Screenshot |
 | --- | --- |
-| Main Menu / Dashboard | ![Main Screen](https://via.placeholder.com/600x350?text=Digital+Library+Dashboard) |
-| Book Search (O(log n)) | ![Search Screen](https://via.placeholder.com/600x350?text=AVL+Tree+Search+Operation) |
+| Main Menu / Dashboard | ![Book Screen](screenshot/book.png) |
+| Book Search (O(log n)) | ![Report Screen](screenshot/report.png) |
 
 ---
 
